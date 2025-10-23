@@ -1,0 +1,13 @@
+prefix=c:/xampp/htdocs/Omara/.conda/Library
+exec_prefix=c:/xampp/htdocs/Omara/.conda/Library
+libdir=c:/xampp/htdocs/Omara/.conda/Library/lib
+sharedlibdir=c:/xampp/htdocs/Omara/.conda/Library/lib
+includedir=c:/xampp/htdocs/Omara/.conda/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
